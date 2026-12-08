@@ -1,0 +1,8 @@
+[hook] Jangan pernah memaksa laci kantor jam tiga pagi kalau belum siap.
+[setup_lock] Raka cuma ingin mengambil map lembur sebelum pulang, tapi laci paling bawah itu macet total.
+[rule_vibrate] Padahal kuncinya ada di tangannya, dan laci bergetar pelan mendekati jam empat.
+[pry_sand] Karena nggak sabar, jam tiga lima belas ia mencongkelnya pakai penggaris besi. Yang keluar malah segenggam pasir pantai ke sepatunya.
+[shake_fish] Jam tiga tiga puluh lima ia menggoyangnya kencang, lalu muncul ikan mas kecil yang melompat ke gelas kopinya.
+[tick_tense] Jam tiga lima puluh detak laci berbunyi lebih keras dari jam dinding.
+[four_am_note] Tepat pukul empat, laci terbuka sendiri dengan bunyi klik lembut. Isinya bukan rahasia, cuma kertas bertuliskan: Kerjaanmu sudah beres, silakan tidur.
+[payoff_mug] Layar sudah tersimpan rapi. Yang bikin lembur ternyata laci rajin.
